@@ -1,6 +1,5 @@
 @charset "UTF-8";
 
-
 body {
     font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', sans-serif;
     line-height: 1.8;
@@ -25,7 +24,7 @@ body {
 
 .site-title a {
     color: #333;
-    font-size: 50px;
+    font-size: 40px;
     text-decoration: none;
 }
 
@@ -188,7 +187,7 @@ body {
 }
 
 .work-detail {
-    margin-bottom: 35px;
+    margin: 50px;
 }
 
 .work-detail p {
