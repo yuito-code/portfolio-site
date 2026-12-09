@@ -8,6 +8,8 @@
 ## 🛠 使用技術
 - HTML
 - CSS
+- React
+- TypeScript
 
 
 ## 📘 サイトの概要
