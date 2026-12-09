@@ -5,6 +5,10 @@
 
 公開URL: https://yuito-code.github.io/portfolio-site/
 
+<img width="2770" height="1398" alt="image" src="https://github.com/user-attachments/assets/a823da42-d51c-4522-9854-5cfc2d6fa739" />
+
+<hr>
+
 ## 🛠 使用技術
 - HTML
 - CSS
