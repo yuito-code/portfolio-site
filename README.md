@@ -7,8 +7,6 @@
 
 <img width="2770" height="1398" alt="image" src="https://github.com/user-attachments/assets/a823da42-d51c-4522-9854-5cfc2d6fa739" />
 
-<hr>
-
 ## 🛠 使用技術
 - HTML
 - CSS
@@ -38,8 +36,6 @@
 <h1 align="left">user-management-app</h1>
 
 <p align="left"> React + TypeScriptを使用して作成したユーザー管理Webアプリケーション </p>
-
-<hr>
 
 <h2>📌 概要</h2>
 
