@@ -12,9 +12,6 @@
 ## 🛠 使用技術
 - HTML
 - CSS
-- React
-- TypeScript
-
 
 ## 📘 サイトの概要
 シンプルで分かりやすい構成を意識し、初めて見る人でもスムーズに読み進められるようにデザインしました。
@@ -51,6 +48,8 @@
 <p> ReactでのAPI通信、状態管理、コンポーネント分割、カスタムフックなどを学習することを目的として開発しました。 </p>
 
 <hr>
+
+<img width="1440" height="1492" alt="image" src="https://github.com/user-attachments/assets/74fbcd12-6679-41b9-98ef-8b6c20b7940e" />
 
 <h2>🚀 使用技術</h2>
 
