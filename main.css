@@ -1,312 +1,652 @@
 @charset "UTF-8";
 
-body {
-    font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', sans-serif;
-    line-height: 1.8;
-    color: #333;
-    background-color: #f8f8f8;
-    margin: 0;
-    padding: 0;
+/* よく使う色をまとめておく */
+:root {
+    --main-color: #2b6cb0;
+    --text-color: #333;
+    --gray-bg: #f4f7fa;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Noto Sans JP", sans-serif;
+    line-height: 1.8;
+    color: var(--text-color);
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ---------- ヘッダー ---------- */
 #global-header {
-    background-color: #fff;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    z-index: 100;
 }
 
 #global-header nav {
+    max-width: 1100px;
     margin: 0 auto;
-    padding: 15px 15px;
+    padding: 15px 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 20px;
 }
 
-.site-title a {
-    color: #333;
-    font-size: 40px;
-    text-decoration: none;
+.site-title {
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.site-title span {
+    font-size: 14px;
+    color: var(--main-color);
+    margin-left: 5px;
 }
 
 .nav-links {
     list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
     padding: 0;
-    margin: 0;
-    display: flex;
-    gap: 20px;
-    font-size: 20px;
-    align-items: center;
 }
 
-.nav-links li {
-    margin: 0;
+.nav-links a {
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    transition: color 0.2s;
 }
 
-.nav-links li a {
-    color: #555;
-    text-decoration: none;
-    font-weight: 500;
-    transition: color 0.15s ease;
+.nav-links a:hover {
+    color: var(--main-color);
 }
 
-.nav-links li a:hover,
-.nav-links li a:focus {
-    color: #007bff
+.menu-btn {
+    display: none;
 }
 
-.hero-section .container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 40px 0;
-}
-
-.hero-section img {
-    width: 100%;
-    height: 50vh;
-    border-radius: 0;
-    object-fit: cover;
-    display: block;
-}
-
-.profile-img {
-    width: 200px;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 50%;
-    display: block;
-    margin: 20px auto;
-}
-
-.about h3 {
-    font-family: "Noto Sans JP", sans-serif;
-    font-optical-sizing: auto;
-    font-style: normal;
-}
-
-.about-container {
+/* ---------- メインビジュアル ---------- */
+.hero-section {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("images/hero.jpg");
+    background-size: cover;
+    background-position: center;
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 40px;
-    flex-wrap: wrap;
-}
-
-.profile-img {
-    width: 400px;
-    height: 400px;
-    object-fit: cover;
-    border-radius: 50%;
-    margin: 0;
-}
-
-.about-text {
-    max-width: 500px;
-    text-align: left;
-}
-
-.about-text p {
-    font-size: 20px;
-    font-family: serif;
-}
-
-#skills {
-    background-color:#80bfff;
-}
-
-.skills-menu {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    max-width: 1050px;
-    margin: auto;
-}
-
-.skills-menu div {
-    width: 350px;
-}
-
-.skills-menu p {
-    font-size: 20px;
-}
-
-.content-section {
-    padding: 100px 0;
-    border-top: 1px solid #eee;
+    color: #fff;
     text-align: center;
-    border-bottom: 3px solid #fff
 }
 
+.hero-sub {
+    font-family: "Montserrat", sans-serif;
+    letter-spacing: 0.2em;
+    margin: 0;
+}
 
-.content-section h2 {
-    text-align: center;
-    font-size: 50px;
-    margin: 0 0 40px 0;
-    border-bottom: 3px solid #007bff;
+.hero-text h1 {
+    font-size: 48px;
+    line-height: 1.4;
+    margin: 10px 0 20px;
+}
+
+.hero-links {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.hero-btn {
     display: inline-block;
-    padding-bottom: 5px;
+    padding: 12px 36px;
+    border: 2px solid #fff;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #fff;
+    color: var(--text-color);
+}
+
+/* ---------- 共通セクション ---------- */
+.content-section {
+    padding: 100px 20px;
+}
+
+.bg-gray {
+    background-color: var(--gray-bg);
+}
+
+.section-title {
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    text-align: center;
+    margin: 0 0 50px;
     line-height: 1.2;
 }
 
-.content-section p {
-    font-size: 20px;
-    font-family: serif;
+.section-title span {
+    display: block;
+    font-family: "Noto Sans JP", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--main-color);
+    margin-top: 10px;
 }
 
-#goals p {
-    max-width: 800px;
-    width: calc(100% - 40px);
-    margin: 0 auto;
-    box-sizing: border-box;
-
-    font-size: clamp(14px, 1.5vw, 20px);
-    line-height: 2;
-    font-family: serif;
-    text-align: left;
-    font-size: 20px;
-}
-
-
-.work-item {
-    background-color: #fff;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    padding: clamp(20px, 5vw, 60px);
-    margin: 0 auto 30px;
-    max-width: 1400px;
-    width: calc(100% - 40px);
-    box-sizing: border-box;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
-    font-family: serif;
-}
-
-.work-item h3 {
-    font-size: clamp(18px, 2.2vw, 22px);
-    line-height: 1.5;
-    margin: 0 0 30px;
-}
-
-.work-detail {
-    margin: 50px;
-}
-
-.work-detail p {
-    max-width: 700px;
-    margin: 0 auto;
-    font-size: clamp(16px, 1.5vw, 20px);
-    line-height: 1.9;
-    font-family: serif;
-    text-align: left;
-}
-
-.tech-list {
+.tag-list {
+    list-style: none;
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
     gap: 8px;
+    padding: 0;
     margin: 0;
+}
+
+.tag-list li {
+    background-color: #e6f0fa;
+    color: var(--main-color);
+    font-size: 14px;
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--main-color);
+    color: #fff;
+    border: 2px solid var(--main-color);
+    padding: 10px 28px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+.btn-outline {
+    background-color: #fff;
+    color: var(--main-color);
+}
+
+/* ---------- 自己紹介 ---------- */
+.about-container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.profile-img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.about-text h3 {
+    font-size: 24px;
+    margin: 0 0 10px;
+}
+
+.about-role {
+    color: var(--main-color);
+    font-weight: 500;
+    margin: 0 0 10px;
+}
+
+.strength-list {
+    max-width: 1000px;
+    margin: 60px auto 0;
     padding: 0;
     list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
 }
 
-.tech-list li {
-    padding: 6px 12px;
-    background-color: #eef5fc;
-    border-radius: 6px;
-    color: #315d87;
+.strength-list li {
+    border-top: 3px solid var(--main-color);
+    padding-top: 15px;
+}
+
+.strength-list h4 {
+    font-size: 17px;
+    margin: 0 0 8px;
+}
+
+.strength-list p {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* ---------- 経歴 ---------- */
+.timeline {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+    border-left: 3px solid var(--main-color);
+}
+
+.timeline li {
+    position: relative;
+    padding: 0 0 40px 30px;
+}
+
+.timeline li:last-child {
+    padding-bottom: 0;
+}
+
+/* 線の上の丸 */
+.timeline li::before {
+    content: "";
+    position: absolute;
+    left: -10px;
+    top: 6px;
+    width: 14px;
+    height: 14px;
+    background-color: #fff;
+    border: 3px solid var(--main-color);
+    border-radius: 50%;
+}
+
+.timeline-date {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    color: var(--main-color);
+    margin: 0;
+}
+
+.timeline h3 {
+    font-size: 18px;
+    margin: 0 0 5px;
+}
+
+.timeline p {
+    margin: 0;
+}
+
+/* ---------- スキル ---------- */
+.skills-menu {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.skill-card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.skill-card h3 {
+    font-size: 18px;
+    margin: 0 0 15px;
+}
+
+/* ---------- 成果物 ---------- */
+.works-sub {
+    max-width: 1100px;
+    margin: 0 auto 24px;
     font-size: 20px;
+    padding-left: 12px;
+    border-left: 4px solid var(--main-color);
+    line-height: 1.4;
 }
 
-@media (max-width: 600px) {
-    .work-item {
-        padding: 18px;
-    }
-
-    .work-item h3 {
-        font-size: 19px;
-    }
+.works-grid {
+    max-width: 1100px;
+    margin: 0 auto 70px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
 }
 
-#hobby {
-    background-color: #80bfff;
+.works-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+    margin-bottom: 0;
 }
 
-
-.hobby-gallery {
+.work-card {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: column;
+    transition: transform 0.3s;
+}
+
+.work-card:hover {
+    transform: translateY(-5px);
+}
+
+.work-thumb {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    border-bottom: 1px solid #eee;
+}
+
+.work-thumb-mentai {
+    object-position: center 25%;
+}
+
+.work-thumb-text {
+    background-color: var(--main-color);
+    color: #fff;
+    display: flex;
+    align-items: center;
     justify-content: center;
-    gap: 30px;
-    margin-top: 40px;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.work-thumb-dark {
+    background-color: #1f2a37;
+}
+
+.work-body {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.work-body h4 {
+    font-size: 18px;
+    margin: 0 0 10px;
+}
+
+.work-body p {
+    font-size: 14px;
+    margin: 0 0 15px;
+}
+
+.work-links {
+    display: flex;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+.work-links .btn {
+    padding: 8px 22px;
+    font-size: 14px;
+}
+
+/* ---------- 趣味 ---------- */
+.hobby-gallery {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
 }
 
 .hobby-item {
-    max-width: 300px;
-    text-align: center;
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    display: flex;
 }
 
+/* 写真の高さを文章の長さに合わせる */
 .hobby-item img {
-    width: 100%;
-    height: 250px;
+    width: 40%;
+    flex-shrink: 0;
+    contain: size;
+    min-height: 200px;
     object-fit: cover;
-    border-radius: 12px;
-    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
-    filter: brightness(105%) contrast(95%);
+    display: block;
 }
 
-.hobby-item p {
-    margin-top: 10px;
-    line-height: 1.6;
-    border: 1px solid;
-    border-radius: 5px;
+.hobby-text {
+    padding: 20px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
+.hobby-text h3 {
+    font-size: 17px;
+    margin: 0 0 8px;
+}
+
+.hobby-text p {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* AI開発だけ横いっぱいにする */
+.hobby-item-wide {
+    grid-column: 1 / 3;
+}
+
+.hobby-item-wide img {
+    min-height: 240px;
+    object-position: center;
+}
+
+/* ---------- 目標 ---------- */
+.goals-box {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+.goals-box p {
+    margin: 0 0 15px;
+}
+
+.goals-box p:last-child {
+    margin-bottom: 0;
+}
+
+/* ---------- 連絡先 ---------- */
 #contact {
-    width: 100%;
-    background-color: #80bfff;
-    padding-top: 40px 0;
+    background-color: #1f2a37;
+    color: #fff;
+    padding: 100px 20px 30px;
     text-align: center;
 }
 
-.form p {
-    margin-bottom: 0px;
+#contact .section-title span {
+    color: #90cdf4;
 }
 
-#contact a {
-    color: #99ccff;
-    text-decoration: none;
+.contact-lead {
+    margin: -20px 0 10px;
 }
 
-.form input {
-    width: 255px;
-    height: 28px;
+.contact-note {
+    margin: 0 0 40px;
     font-size: 14px;
+    color: #cbd5e0;
 }
 
-.form textarea {
-    width: 370px;
-    height: 210px;
-    font-size: 14px;
+.footer-github {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #90cdf4;
 }
 
-.button {
-    width: 60px;
-    height: 40px;
-    font-size: auto;
-    margin: 20px;
-    padding: 5px;
-
-}
-
-footer small {
+#contact small {
     display: block;
-    padding: 8px;
-    color: #fff;
-    padding: 0px;
-
 }
 
-.footer-bottom {
-    background-color: #555;
+.contact-form {
+    max-width: 500px;
+    margin: 0 auto 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
 }
 
+.contact-form label {
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 6px;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.contact-form .btn {
+    align-self: center;
+}
+
+/* ---------- ふわっと表示 ---------- */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s, transform 0.8s;
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ---------- タブレット ---------- */
+@media (max-width: 1024px) {
+    .skills-menu,
+    .works-grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ---------- スマホ ---------- */
+@media (max-width: 768px) {
+    .menu-btn {
+        display: block;
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+
+    .menu-btn span {
+        display: block;
+        width: 26px;
+        height: 2px;
+        background-color: var(--text-color);
+        margin: 6px 0;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        gap: 0;
+        background-color: #fff;
+        text-align: center;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 15px;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+    .content-section {
+        padding: 70px 20px;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .about-container {
+        flex-direction: column;
+    }
+
+    .hero-links {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .profile-img {
+        width: 220px;
+        height: 220px;
+    }
+
+    .skills-menu,
+    .strength-list,
+    .works-grid,
+    .works-grid-3,
+    .hobby-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .hobby-item-wide {
+        grid-column: auto;
+    }
+
+    .hobby-item {
+        flex-direction: column;
+    }
+
+    .hobby-item img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .goals-box {
+        padding: 25px;
+    }
+}

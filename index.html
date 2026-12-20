@@ -3,195 +3,411 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Y.Mのポートフォリオサイト。プロフィール、スキル、制作実績、趣味などを紹介しています。">
+    <meta name="description" content="Y.Mのポートフォリオサイト。React / TypeScriptを中心としたWeb開発の制作実績を紹介しています。">
     <title>Y.M | Portfolio</title>
-    <link rel="stylesheet" href="main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Zen+Kaku+Gothic+New&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
 </head>
 
 <body>
     <header id="global-header">
         <nav>
-            <div class="site-title">
-                <h2><a href="#profile">profile</a></h2>
-            </div>
+            <a href="#profile" class="site-title">Y.M <span>Portfolio</span></a>
+
+            <button class="menu-btn" aria-label="メニューを開く">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
             <ul class="nav-links">
-                <li><a href="#about">自己紹介</a></li>
-                <li><a href="#skills">スキル</a></li>
-                <li><a href="#works">成果物</a></li>
-                <li><a href="#hobby">趣味</a></li>
-                <li><a href="#goals">目標</a></li>
-                <li><a href="#contact">連絡先</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#career">Career</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#works">Works</a></li>
+                <li><a href="#hobby">Hobby</a></li>
+                <li><a href="#goals">Goals</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
-
     </header>
 
     <section id="profile" class="hero-section">
-        <img src="images/IMG_3621.jpg" alt="サンプル画像">
+        <div class="hero-text">
+            <p class="hero-sub">Always Learning. Always Building.</p>
+            <h1>アイデアを、<br>価値あるサービスへ。</h1>
+            <p>React / TypeScript を中心にWeb開発をしています。</p>
+            <div class="hero-links">
+                <a href="#works" class="hero-btn">成果物を見る</a>
+                <a href="https://github.com/yuito-code" target="_blank" rel="noopener noreferrer" class="hero-btn">GitHub</a>
+            </div>
+        </div>
     </section>
 
-    <section id="about" class="content-section">
-        <h2>自己紹介</h2>
+    <section id="about" class="content-section fade-in">
+        <h2 class="section-title">About<span>自己紹介</span></h2>
 
         <div class="about-container">
-            <img src="images/IMG_5050.JPG" alt="顔写真" class="profile-img">
+            <img src="images/profile.jpg" alt="川辺で両手を広げる本人の後ろ姿" class="profile-img">
 
             <div class="about-text">
-                <h3>Y,M</h3>
+                <h3>Y.M</h3>
+                <p class="about-role">Webエンジニア / フロントエンド</p>
                 <p>
-                    IT技術を活用して身近な課題を解決し、ユーザーにとって便利で価値のあるサービスを生み出したいと考え、Webエンジニアを目指すようになりました。<br>
-                    現在はフロントエンド開発を中心に学習しており、JavaScriptやReactの習得に取り組んでいます。ユーザーにとって見やすく使いやすいサービスを開発できるエンジニアを目指し、日々技術力の向上に努めています。
+                    IT技術を活用して身近な課題を解決し、ユーザーにとって便利で価値のあるサービスを生み出したいと考え、Webエンジニアを目指すようになりました。
+                </p>
+                <p>
+                    現在はReact / TypeScriptを中心に、Node.jsやLaravelを使ったバックエンドの開発にも取り組んでいます。
+                    ただ動くものを作るだけでなく、設計・実装・テスト・デプロイまで、開発の一連の流れを理解することを大切にしています。
                 </p>
             </div>
         </div>
+
+        <ul class="strength-list">
+            <li>
+                <h4>01. 役割を分けた設計</h4>
+                <p>API通信・状態管理・画面表示を分けて、読みやすく直しやすいコードを意識しています。</p>
+            </li>
+            <li>
+                <h4>02. テストと自動化</h4>
+                <p>Vitest・React Testing Libraryでテストを書き、GitHub Actionsで自動実行しています。</p>
+            </li>
+            <li>
+                <h4>03. 作って公開するまで</h4>
+                <p>Vercel・GitHub Pagesで公開し、READMEに使い方や工夫した点をまとめています。</p>
+            </li>
+        </ul>
     </section>
 
-    <section id="skills" class="content-section">
-        <h2>スキルセット</h2>
+    <section id="career" class="content-section bg-gray fade-in">
+        <h2 class="section-title">Career<span>経歴</span></h2>
+
+        <ol class="timeline">
+            <li>
+                <p class="timeline-date">2021.04 – 2023.02</p>
+                <h3>計測機器メーカー 製造職（正社員）</h3>
+                <p>流量計や水道メーターの製造と、不具合の原因調査を担当しました。条件を一つずつ変えて原因を切り分け、金属片が混入する不具合の発生率を約10%下げました。</p>
+            </li>
+            <li>
+                <p class="timeline-date">2024.04 – 2026.03</p>
+                <h3>通信制短期大学 経営学部</h3>
+                <p>仕事やビジネスの仕組みを学びたいと考えて進学しました。多くの業務がITに支えられていることを知り、課題を整理して解決する仕事がしたいと、入学から約1年後にエンジニアを目指すことを決めました。</p>
+            </li>
+            <li>
+                <p class="timeline-date">2025.04 – 2025.10</p>
+                <h3>プログラミングスクール</h3>
+                <p>短期大学と並行して、PHP（Laravel）やJavaScriptを学びました。ログインやフォロー機能のあるSNS風アプリを制作しました。</p>
+            </li>
+            <li>
+                <p class="timeline-date">2026.02 – 現在</p>
+                <h3>IT企業 内定（入社前研修）・個人開発</h3>
+                <p>研修では、API仕様書と画面設計書をもとにReact / TypeScriptで画面を開発し、プルリクエストごとにコードレビューを受けています。個人開発では、テストやCIにも取り組んでいます。</p>
+            </li>
+        </ol>
+    </section>
+
+    <section id="skills" class="content-section fade-in">
+        <h2 class="section-title">Skills<span>スキルセット</span></h2>
 
         <div class="skills-menu">
-
-            <div>
+            <div class="skill-card">
                 <h3>🌐 フロントエンド</h3>
-                <p>JavaScript, TypeScript, React</p>
-            </div>
-
-            <div>
-                <h3>💻 バックエンド</h3>
-                <p>PHP(Laravel)</p>
-            </div>
-
-            <div>
-                <h3>🗃️ データベース</h3>
-                <p>MySQL</p>
-            </div>
-
-            <div>
-                <h3>⚙️ 開発環境・ツール</h3>
-                <p>Docker, Git, GitHub, VSCode,Cursor,GitHub Copilot,ChatGPT</p>
-            </div>
-
-            <div>
-                <h3>💿 OS</h3>
-                <p>macOS,Windows</p>
-            </div>
-
-        </div>
-
-    </section>
-
-    <section id="works" class="content-section">
-
-        <h2>成果物 (Projects)</h2>
-
-        <article class="work-item">
-            <h3>プロジェクト名：ユーザー管理Webアプリケーション</h3>
-
-            <div class="work-detail">
-                <h3>概要</h3>
-                <p>
-                    ReactとTypeScriptを使用して開発した
-                    ユーザー情報を管理する簡易的なWebアプリケーションです。
-                    REST APIを通じてユーザー情報の取得・登録・更新・削除を行う
-                    CRUD機能を実装しました。
-                    また、API通信処理をサービス層に分離し、
-                    画面表示とデータ処理を整理しています。
-                </p>
-            </div>
-
-            <div class="work-detail">
-                <h3>使用技術</h3>
-                <ul class="tech-list">
-                    <li>React</li>
+                <ul class="tag-list">
+                    <li>HTML / CSS</li>
+                    <li>JavaScript</li>
                     <li>TypeScript</li>
+                    <li>React</li>
+                    <li>React Router</li>
+                    <li>Tailwind CSS</li>
                     <li>Vite</li>
-                    <li>REST API</li>
-                    <li>Fetch API</li>
                 </ul>
             </div>
 
-            <h3><a href="https://user-management-app-dpvh.vercel.app/" target="_blank" rel="noopener noreferrer">ユーザー管理Webアプリケーションデモを見る</a></h3>
-        </article>
+            <div class="skill-card">
+                <h3>💻 バックエンド</h3>
+                <ul class="tag-list">
+                    <li>Node.js</li>
+                    <li>Express</li>
+                    <li>PHP</li>
+                    <li>Laravel</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3>🗃️ データベース</h3>
+                <ul class="tag-list">
+                    <li>MySQL</li>
+                    <li>PostgreSQL</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3>🧪 テスト・CI/CD</h3>
+                <ul class="tag-list">
+                    <li>Vitest</li>
+                    <li>React Testing Library</li>
+                    <li>MSW</li>
+                    <li>GitHub Actions</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3>⚙️ 開発環境・ツール</h3>
+                <ul class="tag-list">
+                    <li>Git / GitHub</li>
+                    <li>Docker</li>
+                    <li>VSCode</li>
+                    <li>Postman</li>
+                    <li>Vercel</li>
+                    <li>Figma</li>
+                    <li>Notion</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3>🤖 AIツール</h3>
+                <ul class="tag-list">
+                    <li>Claude</li>
+                    <li>GitHub Copilot</li>
+                    <li>Cursor</li>
+                    <li>ChatGPT</li>
+                </ul>
+            </div>
+        </div>
     </section>
 
-    <section id="hobby" class="content-section">
-        <h2>趣味</h2>
+    <section id="works" class="content-section bg-gray fade-in">
+        <h2 class="section-title">Works<span>成果物</span></h2>
+
+        <h3 class="works-sub">Webアプリケーション</h3>
+
+        <div class="works-grid">
+            <article class="work-card">
+                <img src="images/user-management.jpg" alt="ユーザー管理アプリの画面" class="work-thumb">
+                <div class="work-body">
+                    <h4>ユーザー管理アプリ</h4>
+                    <p>ユーザーの一覧・検索・登録・編集・削除ができる管理画面です。API通信をサービス層に、状態管理をカスタムHooksに分け、テストも書いています。</p>
+                    <ul class="tag-list">
+                        <li>React</li>
+                        <li>TypeScript</li>
+                        <li>React Router</li>
+                        <li>Tailwind CSS</li>
+                        <li>Vitest</li>
+                    </ul>
+                    <div class="work-links">
+                        <a href="https://user-management-app-dpvh.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn">デモ</a>
+                        <a href="https://github.com/yuito-code/user-management-app" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="work-card">
+                <div class="work-thumb work-thumb-text">
+                    <p>Testing<br>&amp; CI/CD</p>
+                </div>
+                <div class="work-body">
+                    <h4>テスト・CI/CD 学習プロジェクト</h4>
+                    <p>単体テスト・結合テストを実装し、GitHub Actionsでテスト・ビルド・デプロイを自動化しました。APIのレスポンスはMSWでモックしています。</p>
+                    <ul class="tag-list">
+                        <li>React</li>
+                        <li>TypeScript</li>
+                        <li>Vitest</li>
+                        <li>MSW</li>
+                        <li>GitHub Actions</li>
+                    </ul>
+                    <div class="work-links">
+                        <a href="https://testing-practice.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn">デモ</a>
+                        <a href="https://github.com/yuito-code/testing-practice" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="work-card">
+                <div class="work-thumb work-thumb-text work-thumb-dark">
+                    <p>REST API<br>Express × PostgreSQL</p>
+                </div>
+                <div class="work-body">
+                    <h4>ユーザー管理API</h4>
+                    <p>ExpressとTypeScriptで作ったREST APIです。DockerでPostgreSQLを立ち上げ、SQLでCRUD処理を実装し、Postmanで動作を確認しました。</p>
+                    <ul class="tag-list">
+                        <li>Node.js</li>
+                        <li>Express</li>
+                        <li>TypeScript</li>
+                        <li>PostgreSQL</li>
+                        <li>Docker</li>
+                    </ul>
+                    <div class="work-links">
+                        <a href="https://github.com/yuito-code/express-pg-user-api" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="work-card">
+                <img src="images/microposts.jpg" alt="Micropostsの投稿一覧画面" class="work-thumb">
+                <div class="work-body">
+                    <h4>Microposts（SNS風アプリ）</h4>
+                    <p>投稿・フォロー・タイムラインができるSNS風アプリです。ログイン機能や、フォローの多対多のテーブル設計をLaravelのMVCで実装しました。</p>
+                    <ul class="tag-list">
+                        <li>PHP</li>
+                        <li>Laravel</li>
+                        <li>MySQL</li>
+                        <li>Docker</li>
+                    </ul>
+                    <div class="work-links">
+                        <a href="https://github.com/yuito-code/microposts-2" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <h3 class="works-sub">個人開発（アプリ・ゲーム）</h3>
+
+        <div class="works-grid works-grid-3">
+            <article class="work-card">
+                <img src="images/suneru-todo.jpg" alt="すねるToDoの画面" class="work-thumb">
+                <div class="work-body">
+                    <h4>すねるToDo</h4>
+                    <p>放っておくとタスクがすねて、最後は家出するToDoアプリ。期限が近づくほどキャラの機嫌が悪くなります。AIを活用して開発しました。</p>
+                    <ul class="tag-list">
+                        <li>HTML / CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                    <div class="work-links">
+                        <a href="https://yuito-code.github.io/suneru-todo/" target="_blank" rel="noopener noreferrer" class="btn">デモ</a>
+                        <a href="https://github.com/yuito-code/suneru-todo" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="work-card">
+                <img src="images/goal-rush.jpg" alt="ゴールラッシュ・スタジアムの試合画面" class="work-thumb">
+                <div class="work-body">
+                    <h4>ゴールラッシュ・スタジアム</h4>
+                    <p>架空の8クラブでリーグ優勝を目指す5人制サッカーゲーム。スマホでもPCでも遊べます。AIを活用して開発しました。</p>
+                    <ul class="tag-list">
+                        <li>JavaScript</li>
+                        <li>React</li>
+                        <li>Canvas API</li>
+                    </ul>
+                    <div class="work-links">
+                        <a href="https://yuito-code.github.io/goal-rush-stadium/" target="_blank" rel="noopener noreferrer" class="btn">遊ぶ</a>
+                        <a href="https://github.com/yuito-code/goal-rush-stadium" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="work-card">
+                <img src="images/mentai-stick.jpg" alt="ピリッと！めんたいスティックのタイトル画面" class="work-thumb work-thumb-mentai">
+                <div class="work-body">
+                    <h4>ピリッと！めんたいスティック</h4>
+                    <p>落ちてくるスティックをカップで集めるキャッチゲーム。コンボやフィーバーで得点が伸びます。AIを活用して開発しました。</p>
+                    <ul class="tag-list">
+                        <li>JavaScript</li>
+                        <li>React</li>
+                        <li>Canvas API</li>
+                    </ul>
+                    <div class="work-links">
+                        <a href="https://yuito-code.github.io/mentai-stick/" target="_blank" rel="noopener noreferrer" class="btn">遊ぶ</a>
+                        <a href="https://github.com/yuito-code/mentai-stick" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="hobby" class="content-section fade-in">
+        <h2 class="section-title">Hobby<span>趣味</span></h2>
 
         <div class="hobby-gallery">
-
-            <div class="hobby-item">
-                <img src="images/IMG_5808.jpg" alt="趣味画像">
-                <h3>旅行</h3>
-                <p>その土地ならではの文化や観光地を回ることが多いです。<br>
-                    新しい価値観や発見があり心も豊かになります。
-                </p>
+            <div class="hobby-item hobby-item-wide">
+                <img src="images/hobby-ai.jpg" alt="ノートパソコンでコードを書いている机の写真">
+                <div class="hobby-text">
+                    <h3>AI開発</h3>
+                    <p>ClaudeなどのAIツールを使って、ゲームやちょっと変わったアプリを作るのが最近の楽しみです。思いついたアイデアを自分から形にし、動かして試しながら直していく中で、主体的にものづくりに取り組む姿勢が身についています。</p>
+                </div>
             </div>
 
             <div class="hobby-item">
-                <img src="images/IMG_0425.jpg" alt="サッカー画像">
-                <h3>サッカー観戦</h3>
-                <p>国内外の試合をよくチェックしています。
-                    チームの一体感や選手の努力に刺激を受け、自分も頑張ろうという気持ちになります。</p>
+                <img src="images/hobby-travel.jpg" alt="旅行の写真">
+                <div class="hobby-text">
+                    <h3>旅行</h3>
+                    <p>知らない街を歩くと、自分の当たり前が当たり前ではないことに気づきます。そうした新しい発見が楽しくて、休みができると出かけたくなります。開発でも思い込みで進めず、使う人の立場や違う視点から考えることを大切にしています。</p>
+                </div>
             </div>
 
             <div class="hobby-item">
-                <img src="images/IMG_2196.jpg" alt="筋トレ画像">
-                <h3>筋力トレーニング</h3>
-                <p>体を動かすことが好きで、日課として筋トレを続けています。<br>
-                    コツコツ継続することで、自分の成長を実感できるのが楽しいです。</p>
+                <img src="images/hobby-soccer.jpg" alt="サッカー観戦の写真">
+                <div class="hobby-text">
+                    <h3>サッカー観戦</h3>
+                    <p>ゴールそのものよりも、そこに至るまでの連携に目が行きます。一人ひとりが役割を果たし、声をかけ合って一体感が生まれる瞬間が好きです。開発でも、周りの状況を見ながら、チームのために動ける人でありたいと思っています。</p>
+                </div>
             </div>
 
             <div class="hobby-item">
-                <img src="images/IMG_9902.JPG" alt="スノーボード写真">
-                <h3>スノーボード</h3>
-                <p>リフト上から眺める景色が絶景です。<br>
-                    最近ではグランドトリックと言われる飛ぶ、回るといった高度な技にも挑戦しています。</p>
+                <img src="images/hobby-training.jpg" alt="筋トレの写真">
+                <div class="hobby-text">
+                    <h3>筋力トレーニング</h3>
+                    <p>昨日より少しだけ重いものを持ち上げる。その小さな積み重ねが、数か月後に大きな差になるのが面白いところです。プログラミングも同じで、すぐに結果が出なくても、継続して努力することを大切にしています。</p>
+                </div>
+            </div>
+
+            <div class="hobby-item">
+                <img src="images/hobby-snowboard.jpg" alt="スノーボードの写真">
+                <div class="hobby-text">
+                    <h3>スノーボード</h3>
+                    <p>何度も転びながら、できなかった技が急にできるようになる瞬間がたまりません。今はグラトリに挑戦中です。うまくいかない原因を考えてもう一度試すところは、エラーと向き合う開発とよく似ていると感じます。</p>
+                </div>
             </div>
 
         </div>
-
     </section>
 
-    <section id="goals" class="content-section">
-        <h2>今後の目標</h2>
-        <p>
-            今後はJavaScriptやReactの理解を深め、幅広い機能を実装できるフロントエンドエンジニアを目指しています。
-            さらに、プログラミングの技術力だけでなく、要件定義や設計などの上流工程にも携わりたいと考えています。
-            将来的には、ユーザーやクライアントの課題を理解し、企画・設計から開発まで一貫して価値を提供できるエンジニアになることが目標です
-        </p>
+    <section id="goals" class="content-section bg-gray fade-in">
+        <h2 class="section-title">Goals<span>今後の目標</span></h2>
+
+        <div class="goals-box">
+            <p>
+                Webアプリケーション開発に幅広く携わり、使う人の課題を解決できるエンジニアになることが目標です。画面の見やすさや使いやすさだけでなく、その裏側で動くAPIやデータベースまで理解し、サービス全体を見ながら開発できる力を身につけたいと考えています。
+            </p>
+            <p>
+                まずは実際の開発現場で経験を積み、任された機能を責任を持って確実に作り上げられるようになることを目指します。設計の意図を理解して実装すること、テストで品質を確かめること、レビューでの指摘を次に活かすことを一つずつ積み重ね、チームから安心して任せてもらえる存在になりたいです。
+            </p>
+            <p>
+                将来的には、要件定義や設計などの上流工程にも関わりたいと考えています。製造業で身につけた原因を切り分けて改善する姿勢と、短期大学で学んだ経営の知識も活かしながら、ユーザーやクライアントの課題を理解し、企画から開発、公開後の改善まで一貫して価値を届けられるエンジニアを目指します。
+            </p>
+        </div>
     </section>
 
     <footer id="contact">
-        <h2>連絡先</h2>
+        <h2 class="section-title">Contact<span>連絡先</span></h2>
+        <p class="contact-lead">ご覧いただきありがとうございます。</p>
+        <p class="contact-note">※ このフォームは見本です。入力しても実際には送信されません。</p>
 
-        <form action="#" method="post">
-            <div class="form">
-                <p>NAME</p>
+        <form action="#" method="post" class="contact-form">
+            <label>
+                NAME
                 <input type="text" name="name" required>
-            </div>
+            </label>
 
-            <div class="form">
-                <p>EMAIL</p>
+            <label>
+                EMAIL
                 <input type="email" name="email" required>
-            </div>
+            </label>
 
-            <div class="form">
-                <p>MESSAGE</p>
-                <textarea name="message" rows="4" required></textarea>
-            </div>
+            <label>
+                MESSAGE
+                <textarea name="message" rows="5" required></textarea>
+            </label>
 
-            <button type="submit" class="button">送信</button>
+            <button type="submit" class="btn">送信する</button>
         </form>
 
-        <div class="footer-bottom">
-            <small>&copy; Y,M portfolie</small>
-        </div>
+        <a href="https://github.com/yuito-code" target="_blank" rel="noopener noreferrer" class="footer-github">GitHub : yuito-code</a>
+        <small>&copy; 2026 Y.M Portfolio</small>
     </footer>
 
+    <script src="main.js"></script>
 </body>
 </html>
