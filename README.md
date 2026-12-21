@@ -45,6 +45,6 @@
 | テスト・CI/CD 学習プロジェクト | React / TypeScript / Vitest / MSW / GitHub Actions | [デモ](https://testing-practice.vercel.app/) ・ [GitHub](https://github.com/yuito-code/testing-practice) |
 | ユーザー管理API | Node.js / Express / TypeScript / PostgreSQL / Docker | [GitHub](https://github.com/yuito-code/express-pg-user-api) |
 | Microposts（SNS風アプリ） | PHP / Laravel / MySQL / Docker | [GitHub](https://github.com/yuito-code/microposts-2) |
-| すねるToDo（AIを活用して開発） | HTML / CSS / JavaScript | [デモ](https://yuito-code.github.io/suneru-todo/) ・ [GitHub](https://github.com/yuito-code/suneru-todo) |
-| ゴールラッシュ・スタジアム（AIを活用して開発） | JavaScript / React / Canvas API | [遊ぶ](https://yuito-code.github.io/goal-rush-stadium/) ・ [GitHub](https://github.com/yuito-code/goal-rush-stadium) |
-| ピリッと！めんたいスティック（AIを活用して開発） | JavaScript / React / Canvas API | [遊ぶ](https://yuito-code.github.io/mentai-stick/) ・ [GitHub](https://github.com/yuito-code/mentai-stick) |
+| すねるToDo | HTML / CSS / JavaScript | [デモ](https://yuito-code.github.io/suneru-todo/) ・ [GitHub](https://github.com/yuito-code/suneru-todo) |
+| ゴールラッシュ・スタジアム | JavaScript / React / Canvas API | [遊ぶ](https://yuito-code.github.io/goal-rush-stadium/) ・ [GitHub](https://github.com/yuito-code/goal-rush-stadium) |
+| ピリッと！めんたいスティック | JavaScript / React / Canvas API | [遊ぶ](https://yuito-code.github.io/mentai-stick/) ・ [GitHub](https://github.com/yuito-code/mentai-stick) |
