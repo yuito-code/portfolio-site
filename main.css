@@ -94,6 +94,10 @@ a {
     text-align: center;
 }
 
+.hero-text {
+    padding: 0 20px;
+}
+
 .hero-sub {
     font-family: "Montserrat", sans-serif;
     letter-spacing: 0.2em;
